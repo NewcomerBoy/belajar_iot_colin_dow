@@ -40,6 +40,6 @@ frames = [frame1, frame2, frame3]
 while True:
   for frame in frames:
     sense_hat.set_pixels(frame)
-    time_sleep(0.5)
+    time.sleep(0.5)
   sense_hat.clear()
   time.sleep(0.2)

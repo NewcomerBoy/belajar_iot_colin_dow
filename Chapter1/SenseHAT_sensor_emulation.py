@@ -1,5 +1,5 @@
 # import SenseHAT simulator
-from sense_hat import SenseHat
+from sense_emu import SenseHat
 
 sense_hat = SenseHat () # assign an instance/object of the SenseHat class to sense_hat
 temp = sense_hat.get_temperature() # use method named "get_temperature()" on the sense_hat object, then the result stored in "temp"

@@ -11,4 +11,4 @@ print("Temperature: {:.2f} Deg.C".format(temp)) # print the data, the data shoul
 print("Humidity: {:.2f}%".format(humidity))
 print("Pressure: {:.2f} milibars".format(press))
 print("Accelerometer Data: X={:.2f}, y={2:.f}, Z={:.2f}".format(accel['x'], accel['y'], accel['z']))
-print("Gyroscope Data: X={:.2f}, y={2:.f}, Z={:.2f}".format(gyroscope['x'], gyroscope['y'], gyroscope['z']))
+print("Gyroscope Data: X={:.2f}, y={:.2f}, Z={:.2f}".format(gyroscope['x'], gyroscope['y'], gyroscope['z']))

@@ -10,5 +10,5 @@ gyroscope = sense_hat.get_gyroscope_raw()
 print("Temperature: {:.2f} Deg.C".format(temp)) # print the data, the data should be formatted into string placeholders and displayed in two decimal places
 print("Humidity: {:.2f}%".format(humidity))
 print("Pressure: {:.2f} milibars".format(press))
-print("Accelerometer Data: X={:.2f}, y={2:.f}, Z={:.2f}".format(accel['x'], accel['y'], accel['z']))
+print("Accelerometer Data: X={:.2f}, y={:.2f}, Z={:.2f}".format(accel['x'], accel['y'], accel['z']))
 print("Gyroscope Data: X={:.2f}, y={:.2f}, Z={:.2f}".format(gyroscope['x'], gyroscope['y'], gyroscope['z']))
